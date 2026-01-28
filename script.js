@@ -28,6 +28,8 @@ function playRound(humanChoice, computerChoice){
 
     if(humanChoice==computerChoice){
         console.log("TIE!!!");
+        humanScore;
+        computerScore;
     
     }else if(humanChoice=="rock" && computerChoice=="paper"){
         console.log("You lose! Paper beats Rock");
@@ -53,8 +55,31 @@ function playRound(humanChoice, computerChoice){
 
 }
 
+function playGame(){
 
-playRound(getHumanChoice(),getComputerChoice());
+    for(let i=1; i<=5;i++){
+        console.log(i)
+        playRound(getHumanChoice(),getComputerChoice());
+
+    }
+
+    if(humanScore==computerScore){
+        console.log(`FINAL US TIE!!!`);
+        
+    
+    }else if(humanScore>computerScore){
+        console.log(`FINAL YOU WIN!!!`);
+        
+    
+    }else if(humanScore>computerScore){
+        console.log(`FINAL YOU LOSE!!!`);
+
+    }
+
+}
+
+
+playGame();
 
 
 
